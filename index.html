@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atendimento UPA💉</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Atendimento da UPA</h1>
+
+<form id="formPaciente">
+    <input type="text" id="nome" placeholder="Nome" required>
+    <input type="number" id="idade" placeholder="Idade" required>
+    <input type="text" id="sintoma" placeholder="Sintoma" required>
+
+    <select id="prioridade">
+        <option value="verde">Verde</option>
+        <option value="amarela">Amarela</option>
+        <option value="vermelha">Vermelha</option>
+    </select>
+
+    <button type="submit">Cadastrar</button>
+</form>
+
+<h2>Fila</h2>
+<p id="contador"></p>
+
+<ul id="fila"></ul>
+
+<button onclick="chamarProximo()">Chamar o próximo da Fila</button>
+<button onclick="limparFila()">Limpar a Fila</button>
+
+<script src="script.js"></script>
+</body>
+</html>
